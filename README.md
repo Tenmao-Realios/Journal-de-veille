@@ -29,7 +29,7 @@
 - **Pourquoi c'est utile pour un développeur web** : Il est nécessaire de suivre l'évolution de JS qui est extrêmement important au développement web et de rester informer de ses nouvelles failles et fonctionalités.
 - **Ce que je vais faire ou vérifier** : Je vais me renseigner sur d'autres groupes pouvant avoir cette même fonction vis-à-vis d'autres langages.
 
-## 27/11/2026 — Injection A05
+## 30/11/2026 — Injection A05
 
 - **Source** : [OWASP Top 10](https://top10.owasp.org/2025/A05_2025-Injection/) — OWASP
 - **Ce que j'ai appris** : Une injection est l'exploitation d'une vulnérabilité dans une page/application permettant à l'utilisateur d'éxécuter du code à l'intérieur.
