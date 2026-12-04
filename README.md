@@ -35,3 +35,19 @@
 - **Ce que j'ai appris** : Une injection est l'exploitation d'une vulnérabilité dans une page/application permettant à l'utilisateur d'éxécuter du code à l'intérieur.
 - **Pourquoi c'est utile pour un développeur web** : 100% des applications sont testées par rapport à au moins une méthode d'injection.
 - **Ce que je vais faire ou vérifier** : Me renseigner sur comment repérer ces failles pour ne pas m'y exposer.
+
+## 04/12/2026 — Les données stockées dans le navigateur
+
+- **Source** : [HTML5 Security - OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html) — OWSAP 
+- **Ce que j'ai appris** : Il vaut mieux utiliser localStorage quand l'accès au données ne demande pas d'autorisation ou autentification particulière. Des attaques XSS peuvent récupérer les données stockées dedans ainsi que charcher des données malicieuses.
+- **Pourquoi c'est utile pour un développeur web** : Pour ne pas risquer de s'exposer à des failles en traitant des données importantes de manière peu sécurisée
+- **Ce que je vais faire ou vérifier** : Me renseigner sur les cas dans lesquels il est raisonnable d'utiliser localStorage.
+
+
+
+## /MM/AAAA — Titre court du sujet
+
+- **Source** : [Multiples Vulnérabilités dans Google Chrome](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/) — CERT-FR 
+- **Ce que j'ai appris** : Le 2 décembre 2026, plusieurs vulnérabilités ont été découvertes dans les versions Extended Stable de Google Chrome antérieures à 156.0.8078.129 sous Windows et Mac. Les risques n'ont pas été spécifiés par l'éditeur qui à sorti des correctifs pour remédier à ces problèmes.
+- **Pourquoi c'est utile pour un développeur web** : une phrase.
+- **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
