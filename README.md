@@ -45,9 +45,9 @@
 
 
 
-## /MM/AAAA — Titre court du sujet
+## 11/12/2026 — Une page en HTTPS qui appelle une API 
 
 - **Source** : [Multiples Vulnérabilités dans Google Chrome](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/) — CERT-FR 
 - **Ce que j'ai appris** : Le 2 décembre 2026, plusieurs vulnérabilités ont été découvertes dans les versions Extended Stable de Google Chrome antérieures à 156.0.8078.129 sous Windows et Mac. Les risques n'ont pas été spécifiés par l'éditeur qui à sorti des correctifs pour remédier à ces problèmes.
-- **Pourquoi c'est utile pour un développeur web** : une phrase.
-- **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
+- **Pourquoi c'est utile pour un développeur web** : Les failles d'un navigateur se répercutent directementsur les mesures que l'on doit prendre pour nos sites.
+- **Ce que je vais faire ou vérifier** : Suivre les actualités des principaux navigateurs.
